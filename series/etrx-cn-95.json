@@ -1,5 +1,5 @@
 {
- "data_month": "2026-08",
+ "data_month": "2026-09",
  "history": [
   [
    "2010-01",
@@ -800,6 +800,10 @@
   [
    "2026-08",
    0.134064
+  ],
+  [
+   "2026-09",
+   0.138661
   ]
  ],
  "history_columns": [
@@ -810,12 +814,12 @@
  "index": "ETRX",
  "label": "China \u2014 toys (HS 95)",
  "latest": {
-  "delta_bps": 253,
-  "duty_free_share": 0.037041,
-  "first_print_vintage": "2026-10-06",
-  "prior_rate": 0.108714,
-  "rate": 0.134064,
-  "rate_dutiable": 0.139221,
+  "delta_bps": 46,
+  "duty_free_share": 0.012853,
+  "first_print_vintage": "2026-11-04",
+  "prior_rate": 0.134064,
+  "rate": 0.138661,
+  "rate_dutiable": 0.140466,
   "vintage_note": "live"
  },
  "license": "The published series and charts are free to use, cite and republish, including commercially, with attribution to ETRX (CC BY 4.0). The full panel, vintage feed, API and any use as a settlement reference require a license.",

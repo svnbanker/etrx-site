@@ -1,5 +1,5 @@
 {
- "data_month": "2026-09",
+ "data_month": "2026-10",
  "history": [
   [
    "2010-01",
@@ -804,6 +804,10 @@
   [
    "2026-09",
    0.3557
+  ],
+  [
+   "2026-10",
+   0.353654
   ]
  ],
  "history_columns": [
@@ -814,12 +818,12 @@
  "index": "ETRX",
  "label": "Steel \u2014 all origins (HS 72+73)",
  "latest": {
-  "delta_bps": -30,
-  "duty_free_share": 0.146048,
-  "first_print_vintage": "2026-11-04",
-  "prior_rate": 0.3587,
-  "rate": 0.3557,
-  "rate_dutiable": 0.416534,
+  "delta_bps": -20,
+  "duty_free_share": 0.15619,
+  "first_print_vintage": "2026-12-09",
+  "prior_rate": 0.3557,
+  "rate": 0.353654,
+  "rate_dutiable": 0.419116,
   "vintage_note": "live"
  },
  "license": "The published series and charts are free to use, cite and republish, including commercially, with attribution to ETRX (CC BY 4.0). The full panel, vintage feed, API and any use as a settlement reference require a license.",

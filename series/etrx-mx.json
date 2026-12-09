@@ -1,5 +1,5 @@
 {
- "data_month": "2026-09",
+ "data_month": "2026-10",
  "history": [
   [
    "2010-01",
@@ -804,6 +804,10 @@
   [
    "2026-09",
    0.031717
+  ],
+  [
+   "2026-10",
+   0.027982
   ]
  ],
  "history_columns": [
@@ -814,12 +818,12 @@
  "index": "ETRX",
  "label": "Mexico \u2014 all chapters",
  "latest": {
-  "delta_bps": -10,
-  "duty_free_share": 0.798901,
-  "first_print_vintage": "2026-11-04",
-  "prior_rate": 0.03268,
-  "rate": 0.031717,
-  "rate_dutiable": 0.157719,
+  "delta_bps": -37,
+  "duty_free_share": 0.827476,
+  "first_print_vintage": "2026-12-09",
+  "prior_rate": 0.031717,
+  "rate": 0.027982,
+  "rate_dutiable": 0.162193,
   "vintage_note": "live"
  },
  "license": "The published series and charts are free to use, cite and republish, including commercially, with attribution to ETRX (CC BY 4.0). The full panel, vintage feed, API and any use as a settlement reference require a license.",

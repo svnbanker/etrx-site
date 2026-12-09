@@ -1,5 +1,5 @@
 {
- "data_month": "2026-09",
+ "data_month": "2026-10",
  "history": [
   [
    "2010-01",
@@ -804,6 +804,10 @@
   [
    "2026-09",
    0.212478
+  ],
+  [
+   "2026-10",
+   0.219631
   ]
  ],
  "history_columns": [
@@ -814,12 +818,12 @@
  "index": "ETRX",
  "label": "China \u2014 all chapters",
  "latest": {
-  "delta_bps": -331,
-  "duty_free_share": 0.280934,
-  "first_print_vintage": "2026-11-04",
-  "prior_rate": 0.245545,
-  "rate": 0.212478,
-  "rate_dutiable": 0.295491,
+  "delta_bps": 72,
+  "duty_free_share": 0.249612,
+  "first_print_vintage": "2026-12-09",
+  "prior_rate": 0.212478,
+  "rate": 0.219631,
+  "rate_dutiable": 0.29269,
   "vintage_note": "live"
  },
  "license": "The published series and charts are free to use, cite and republish, including commercially, with attribution to ETRX (CC BY 4.0). The full panel, vintage feed, API and any use as a settlement reference require a license.",
